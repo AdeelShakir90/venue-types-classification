@@ -124,13 +124,3 @@ Neither command uploads predictions. The datasets, both submission files and
 the virtual environment stay outside Git. See the [one-page report](report/Venue_Types.doc)
 for a summary.
 
-## References and AI assistance
-
-The comparison follows [Madiyar’s Telco Churn project](https://github.com/MadiyarSE/telco-churn-classification)
-and [Hamza’s Credit Risk project](https://github.com/Hamza12332272/credit-risk-classification).
-
-Group 13 supplied the classifiers and protocol. OpenAI Codex assisted with setup,
-inspection, design, preprocessing choices, parameter ranges, implementation,
-execution, analysis, figures, predictions and the report. Codex also simplified
-the notebook, developed the Kaggle extension, verified that its regenerated CSV
-matched the submitted file and prepared this README.
