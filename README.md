@@ -74,14 +74,26 @@ xychart-beta
     bar [0.58422, 0.44843, 0.60965, 0.76225]
 ```
 
-The [notebook](venue_types.ipynb) contains the scaling and parameter plots
-(section 6), holdout confusion matrices (section 7) and runtime curves (section 8).
+The following figures come directly from the [notebook](venue_types.ipynb) and cover the original three-classifier comparison.
+
+### Scaling and hyperparameter sensitivity
+
+![Mean cross-validation macro-F1 with and without scaling as C, neighbor count, tree depth and learning rate vary](figures/sensitivity.png)
+
+### Holdout confusion matrices
+
+![Actual versus predicted classes for logistic regression, k-NN and CatBoost on 2,115 holdout rows](figures/confusion.png)
+
+### Runtime by training set size
+
+![Median fit and prediction times for all three classifiers as training size increases from 845 to 8,458 rows](figures/runtime.png)
 
 ## Repository structure
 
 ```text
 venue_types.ipynb       # Classifier comparison, results and figures
 experiments/kaggle.py   # Neighborhood features, validation and final predictions
+figures/                # PNGs extracted from the notebook
 report/Venue_Types.doc  # One-page Word report
 requirements.txt        # Pinned Python dependencies
 data/                   # Local competition files
