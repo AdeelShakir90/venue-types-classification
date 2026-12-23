@@ -37,3 +37,9 @@ The student supplied the classifiers, split design, seed, metrics, pipeline requ
 ### Protocol review and verification
 
 Codex updated the approval status in the README and this log, rechecked the supplied PDF, inspected the local Python packages and verified Git exclusions for all three CSVs. Codex ran the three existing inspection cells in order using Python and checked dataset shapes, class counts, feature counts and sample ID order. No notebook edits or classification experiments were made.
+
+## 2026-12-23 — Phase 4A environment setup
+
+At the student's request, OpenAI Codex installed the requested packages in the existing Python 3.12.16 virtual environment, retained NumPy and pandas, and pinned the six packages and IPython kernel in `requirements.txt`. Codex checked dependencies, imports and the active Jupyter interpreter. The three existing inspection cells produced identical output before installation and in Jupyter. After a Windows shutdown error, the verification client used the Windows selector event loop for the final successful run. No notebook edits, preprocessing, training, tuning or predictions were performed. The student reviewed and approved Phase 4A. Codex verified that all seven installed versions matched the pins and that Git ignored the virtual environment and all three competition CSVs.
+
+The student cited page 1 of the official Exercise 2 PDF for the restriction limiting generative AI to non-essential work and requiring full disclosure. Page 1 of the supplied copy requires reproducible results and documentation of library versions. Codex reviewed the rendered page and could not verify the AI clause there.
