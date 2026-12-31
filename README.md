@@ -11,6 +11,15 @@ at the time of submission.
 test rows. Each venue has 92 numerical and 13 categorical features. We predict
 `class` (1–4) and keep `ID` only for matching predictions to venues.
 
+## Group 13 files
+
+- [Coursework notebook](Group13_RashidShakirAlimov_VenueTypes.ipynb) follows the 67/33 Credit Risk comparison protocol. Run it from the project root to regenerate the tables and figures in `venue_results/`.
+- [Venue Types report](report/Venue%20Types%20Classification.docx) covers the 67/33 study and the separate competition entry.
+- [Standalone Kaggle notebook](kaggle/Group13_RashidShakirAlimov_VenueTypes_Kaggle.ipynb) reproduces the 0.79228 entry. Attach the original competition files and run all cells on CPU. It writes `/kaggle/working/submission.csv` on Kaggle or `kaggle_output/submission.csv` when run from the project root.
+- [AI assistance record](AI_USAGE.md) describes the work performed.
+
+The results below refer to the original 80/20 study and its competition extension.
+
 ## Key findings
 
 | Model and selected setting | CV macro-F1 | Holdout macro-F1 | Holdout accuracy | Fit time |
@@ -121,6 +130,6 @@ Run the notebook in order to reproduce the comparison and baseline
 ```
 
 Neither command uploads predictions. The datasets, both submission files and
-the virtual environment stay outside Git. See the [one-page report](report/Venue_Types.doc)
+the virtual environment stay outside Git. See the [original two-page report](report/Venue_Types.doc)
 for a summary.
 
